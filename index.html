@@ -3,100 +3,193 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title> Curso: HTML y  Prompts e Inteligencia Artificial en Computación Básica</title>
+  <title>Lic. Juan Manuel Díaz Lavanderos — Docente y Propuestas CTCE 2025–2026</title>
+  <meta name="description" content="Perfil profesional, cursos, diplomados y propuestas para el Consejo Técnico Consultivo Escolar (CTCE) 2025–2026 del CECyT 11 Wilfrido Massieu.">
   <style>
-    body {
-      font-family: 'Segoe UI', sans-serif;
-      background-color: #f4f4f9;
-      margin: 0;
-      padding: 0;
-      color: #333;
+    :root{
+      --bg:#0f172a;        /* slate-900 */
+      --card:#111827;      /* gray-900 */
+      --text:#e5e7eb;      /* gray-200 */
+      --muted:#9ca3af;     /* gray-400 */
+      --accent:#22d3ee;    /* cyan-400 */
+      --accent-2:#a78bfa;  /* violet-400 */
     }
-    header {
-      background-color: #2c3e50;
-      color: white;
-      padding: 20px;
-      text-align: center;
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--text);
+      background: radial-gradient(1200px 600px at 10% 0%, rgba(34,211,238,.12), transparent 60%),
+                  radial-gradient(1000px 600px at 90% 10%, rgba(167,139,250,.10), transparent 60%),
+                  var(--bg);
+      line-height:1.6;
     }
-    h1 {
-      margin: 0;
-      font-size: 2em;
+    header{
+      padding:48px 20px 24px;
+      text-align:center;
     }
-    section {
-      padding: 40px 20px;
-      max-width: 1000px;
-      margin: auto;
+    header h1{
+      margin:0 0 6px;
+      font-size: clamp(1.8rem, 1.2rem + 2vw, 3rem);
+      letter-spacing:.3px;
     }
-    .content-block {
-      margin-bottom: 40px;
+    header p{
+      margin:4px 0;
+      color:var(--muted);
+      font-size:clamp(.95rem, .8rem + .4vw, 1.05rem);
     }
-    .content-block img {
-      max-width: 100%;
-      height: auto;
-      margin-top: 20px;
-      border-radius: 8px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    .container{
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px 56px;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
     }
-    footer {
-      background-color: #2c3e50;
-      color: white;
-      text-align: center;
-      padding: 20px;
-      font-size: 0.9em;
+    @media (min-width: 960px){
+      .container{ grid-template-columns: 1.1fr .9fr; gap: 28px; }
     }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius:16px;
+      padding:22px 20px;
+      backdrop-filter: blur(2px);
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    h2{
+      margin:0 0 14px;
+      font-size:1.25rem;
+      font-weight:700;
+      letter-spacing:.2px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    h2 .tag{
+      font-size:.75rem;
+      color: var(--bg);
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      padding:2px 8px;
+      border-radius:999px;
+      font-weight:700;
+    }
+    ul{margin:0; padding-left:20px}
+    li{margin:6px 0}
+    .pill{
+      display:inline-block;
+      padding:6px 10px;
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:999px;
+      margin:4px 6px 0 0;
+      color:var(--muted);
+      font-size:.9rem;
+    }
+    .cta{
+      margin-top:16px;
+      display:inline-block;
+      text-decoration:none;
+      color:#0b1220;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      padding:10px 14px;
+      border-radius:10px;
+      font-weight:700;
+      border:0;
+    }
+    footer{
+      text-align:center;
+      padding:30px 16px 50px;
+      color:var(--muted);
+      font-size:.95rem;
+    }
+    .grid-2{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:14px;
+    }
+    @media (min-width: 720px){
+      .grid-2{ grid-template-columns: 1fr 1fr; }
+    }
+    .small{font-size:.95rem;color:var(--muted)}
+    .ok{list-style:"✔  "}
+    .dot{list-style:"•  "}
+    .warning{background:#fde68a14;border-color:#fbbf24}
   </style>
 </head>
 <body>
+  <header>
+    <h1>Lic. Juan Manuel Díaz Lavanderos</h1>
+    <p>Docente con 33 años de experiencia · Titular en la Academia de Computación Básica I y II (Turno Matutino)</p>
+    <p class="small">CECyT 11 “Wilfrido Massieu” · Formación académica y propuestas para la comunidad</p>
+  </header>
 
-<header>
-  <h1>CURSO HTML 5 PROMPTS E INTELIGENCIA ARTIFICIAL</h1>
-  <p>Aplicaciones en la enseñanza de Computación Básica</p>
-<p>Profesora Yolanda Estela Reyes Castellanos</p>
-<p>CECYT 11 "WILFRIDO MASSIEU"</p>
+  <main class="container">
+    <section class="card">
+      <h2>Resumen</h2>
+      <p>
+        Soy docente con 33 años de experiencia, titular en la academia de Computación Básica I y II en el turno matutino. A continuación, comparto parte de mi
+        preparación académica y profesional, así como mis propuestas para integrar el Consejo Técnico Consultivo Escolar (CTCE) 2025–2026.
+      </p>
 
+      <div class="grid-2" style="margin-top:10px">
+        <div class="card">
+          <h2><span class="tag">Cursos</span></h2>
+          <ul class="dot">
+            <li>La gamificación como estrategia para apoyar la práctica docente</li>
+            <li>Producción de Videos Educativos</li>
+            <li>Elementos didácticos para el docente politécnico</li>
+            <li>Aprendiendo sobre la normatividad docente</li>
+            <li>Aplicación de herramientas virtuales para la gestión y desarrollo de la educación híbrida</li>
+            <li>Inteligencia Artificial: Herramienta básica para docentes</li>
+            <li>Aprendizaje basado en proyectos con Microsoft Teams y Google Classroom</li>
+            <li>Habilidades de Gestión de talentos</li>
+            <li>Introducción a la IA generativa</li>
+            <li>Excel</li>
+          </ul>
+        </div>
 
-</header>
-<img src="IMAGEN 2.png" alt="Profesora explicando con laptop">
-<section>
-  <div class="content-block">
-    <h2>1. Desarrollo de contenidos educativos</h2>
-    <p>Aprendimos a generar explicaciones claras, ejemplos interactivos y actividades prácticas usando IA para enriquecer los temas de Computación Básica.</p>
-   
-  </div>
+        <div class="card">
+          <h2><span class="tag">Diplomados</span></h2>
+          <ul class="dot">
+            <li>Diplomado Office</li>
+            <li>Diplomado Formación y Actualización Docente</li>
+            <li>Diplomado en Derechos Humanos</li>
+            <li>Diplomado en Gestión de Calidad ISO 9001:2000</li>
+            <li>Ofimática básica</li>
+            <li>La Tutoría en el NMS</li>
+            <li>Desbloquea el futuro: fundamentos esenciales de la inteligencia artificial</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-  <div class="content-block">
-    <h2>2. Búsqueda de videos educativos</h2>
-    <p>Utilizamos prompts para encontrar recursos audiovisuales que complementan nuestras clases, facilitando la comprensión de conceptos clave.</p>
-  </div>
+    <section class="card">
+      <h2>Consejo Técnico Consultivo Escolar 2025–2026</h2>
+      <p class="small">Propuestas para ser integrante del CTCE del CECyT 11 Wilfrido Massieu</p>
 
-  <div class="content-block">
-    <h2>3. Diseño de exámenes y rúbricas</h2>
-    <p>La IA nos ayudó a crear evaluaciones alineadas con los objetivos de aprendizaje, incluyendo rúbricas claras y personalizadas para cada actividad.</p>
-  </div>
+      <ul class="ok">
+        <li>Permíteme ser tu voz en el CTCE, y que se le brinde la atención a tus opiniones y sugerencias, para dar seguimiento y exigir resultados.</li>
+        <li>Dar seguimiento a los proyectos de carácter académico, técnico y administrativo que presenten al Director, profesores y alumnos del plantel.</li>
+        <li>Coadyuvar a formular los proyectos de normas internas de organización y funcionamiento del CECyT, y someterlos por conducto del Director a la consideración del Director General.</li>
+        <li>Hacer del conocimiento del Director General y del Consejo General Consultivo los asuntos sobre los cuales se estime necesaria su intervención.</li>
+        <li>Participar en los asuntos que interesen o afecten a la escuela, centro o unidad y que sean sometidos a consideración por el Director del plantel.</li>
+      </ul>
 
-  <div class="content-block">
-    <h2>4. Nivelación de estudiantes</h2>
-    <p>Generamos materiales específicos para apoyar a estudiantes con rezago, adaptando el contenido a sus necesidades y ritmo de aprendizaje.</p>
-    <img src="IMAGEN 1.png" alt="Exploradores del ciberespacio">
-  </div>
+      <div class="card warning" style="margin-top:14px">
+        <h2>Compromisos transversales</h2>
+        <ul class="ok">
+          <li>Transparencia y rendición de cuentas: informar a la comunidad el presupuesto asignado, cuánto y en dónde se gastó.</li>
+          <li>Asignación de equipamientos e insumos: dar a conocer los criterios de prioridad para el otorgamiento de equipos, materiales y recursos a talleres y laboratorios.</li>
+        </ul>
+      </div>
 
-  <div class="content-block">
-    <h2>5. Edición de imágenes</h2>
-    <p>Aprendimos a mejorar y adaptar imágenes para nuestras clases, creando recursos visuales más atractivos y significativos.</p>
-  </div>
+      <a class="cta" href="mailto:juanmanuel@example.com" title="Contacto por correo">Contactar</a>
+    </section>
+  </main>
 
-  <div class="content-block">
-    <h2>6. Creación de infografías</h2>
-    <p>Diseñamos infografías educativas que resumen temas complejos de forma visual y accesible, como la historia de la computación.</p>
- <img src="Infografía Datos Historia Computación.jpg" alt="Infografía histórica de la computación">
-    
-  </div>
-</section>
-
-
-<footer>
-  Elaborado por Yolanda Reyes · Curso de IA aplicada a la educación · 2025
-</footer>
-
+  <footer>
+    © 2025 • Sitio personal alojado con GitHub Pages · <a href="https://juanmanuelconsejo.github.io" style="color:inherit">juanmanuelconsejo.github.io</a>
+  </footer>
 </body>
 </html>
